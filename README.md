@@ -59,7 +59,7 @@ Buttons pull to GND when pressed, against the RP2350's internal pull-ups.
 ## Origin
 
 Split, with its history, from `hardware/kicad/` in
-[bitwasm-signer-pico](https://github.com/bitwasm-project/bitwasm-signer-pico). The case's front cover and caps
+[bitwasm-signer-pico](https://github.com/habakan/bitwasm-signer-pico). The case's front cover and caps
 come from SeedSigner's Orange Pill (MIT, `hat-carrier/3dprint/seedsigner/LICENSE.md`).
 
 ## License
