@@ -58,4 +58,4 @@ for s in top bottom; do $K pcb render -o docs/carrier_$s.png --side $s --quality
 
 ## 出どころ
 
-[bitwasm-signer-pico](https://github.com/bitwasm-project/bitwasm-signer-pico) の `hardware/kicad/` から履歴ごと切り出しました。ケースの前面とキャップは SeedSigner の [Orange Pill](https://github.com/SeedSigner/seedsigner/tree/dev/enclosures/orange_pill)（MIT）を元にしています（`hat-carrier/3dprint/seedsigner/LICENSE.md`）。
+[bitwasm-signer-pico](https://github.com/habakan/bitwasm-signer-pico) の `hardware/kicad/` から履歴ごと切り出しました。ケースの前面とキャップは SeedSigner の [Orange Pill](https://github.com/SeedSigner/seedsigner/tree/dev/enclosures/orange_pill)（MIT）を元にしています（`hat-carrier/3dprint/seedsigner/LICENSE.md`）。
