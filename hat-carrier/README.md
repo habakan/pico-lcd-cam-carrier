@@ -1,6 +1,6 @@
 # HAT carrier (KiCad draft, Rev E)
 
-A draft carrier board for building a Waveshare 1.3inch LCD HAT, a Pico 2 H and an OV7675 (Arducam B0070) **by plugging them in, without soldering**. The board is ordered with its four connectors already fitted, so the builder only plugs in three boards and tightens the screws. It is a separate line from [Rev D](../pico2h-carrier/README.md), which is assembled by soldering.
+A carrier board for building a Waveshare 1.3inch LCD HAT, a Pico 2 H and an OV7675 (Arducam B0070) **by plugging them in**. Only the four connectors are soldered to the carrier; ordering and assembly are in [ORDERING.md](../ORDERING.md), and the Gerber files the tested board was made from are in [gerber/](gerber/). It is a separate line from [Rev D](../pico2h-carrier/README.md), which is assembled by soldering.
 
 The GPIO assignment matches `src/board_pins.h` in bitwasm-signer-pico (the table in the [README](../README.md)).
 

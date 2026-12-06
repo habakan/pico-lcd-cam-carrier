@@ -32,8 +32,7 @@ of the camera, with a smaller screen, is where the cost comes down.
 ## Not in the table
 
 - Shipping and tax, which are often more than the board itself for a single order.
-- Fitting the connectors at the factory. Rev E was ordered with J1-J4 fitted, so builders need no soldering;
-  that assembly fee will be added from the order.
+- Fitting the connectors at the factory. The tested Rev E was hand-soldered ([ORDERING.md](ORDERING.md)).
 - A USB cable to flash the firmware and power the device.
 
 Prices vary by region and store, and some of these parts are hard to find in some countries.
