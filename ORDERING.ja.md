@@ -25,18 +25,16 @@ Rev E のキャリア基板を JLCPCB に発注し、コネクタ4つをはん�
 
 ## 2. 部品
 
-| 記号 | 部品 | 数 | 面 | 秋月電子 |
+| 記号 | 部品 | 数 | 面 | 購入先 |
 |---|---|---:|---|---|
-| J1, J2 | 1x20 2.54 mm ピンソケット、高さ 8.5 mm | 2 | 裏 | [FH-1x20](https://akizukidenshi.com/catalog/g/g103077/) |
-| J3 | 2x20 2.54 mm ピンヘッダ（オス） | 1 | 表 | [PH-2x20SG/RH](https://akizukidenshi.com/catalog/g/g100080/) |
-| J4 | 2x10 2.54 mm ピンソケット、高さ 8.5 mm | 1 | 裏 | [FH-2x10SG](https://akizukidenshi.com/catalog/g/g100083/) |
-| | Raspberry Pi Pico 2 H（ヘッダ付き） | 1 | 裏、J1/J2 に差す | [SC1632](https://akizukidenshi.com/catalog/g/g130982/) |
-| | Waveshare 1.3inch LCD HAT | 1 | 表、J3 に差す | 見つからず |
-| | Arducam B0070（OV7675） | 1 | 裏、J4 に差す | 見つからず |
-| | M2.5 x 10 mm メス-メスのスペーサー、M2.5 x 5 mm なべねじ | 3 + 6 | | 見つからず |
-| | ケース用 M2 x 25 mm なべねじ | 4 | | 見つからず |
+| J1, J2 | 1x20 2.54 mm ピンソケット、高さ 8.5 mm | 2 | 裏 | [秋月 FH-1x20](https://akizukidenshi.com/catalog/g/g103077/) |
+| J3 | 2x20 2.54 mm ピンヘッダ（オス） | 1 | 表 | [秋月 PH-2x20SG/RH](https://akizukidenshi.com/catalog/g/g100080/) |
+| J4 | 2x10 2.54 mm ピンソケット、高さ 8.5 mm | 1 | 裏 | [秋月 FH-2x10SG](https://akizukidenshi.com/catalog/g/g100083/) |
+| | Raspberry Pi Pico 2 H（ヘッダ付き） | 1 | 裏、J1/J2 に差す | [秋月 SC1632](https://akizukidenshi.com/catalog/g/g130982/) |
+| | Waveshare 1.3inch LCD HAT | 1 | 表、J3 に差す | [スイッチサイエンス](https://www.switch-science.com/products/10818) |
+| | Arducam B0070（OV7675） | 1 | 裏、J4 に差す | [秋月 B0070](https://akizukidenshi.com/catalog/g/g113201/) |
 
-秋月で見つからなかったものは、[BOM.md](BOM.md) の購入先（値段もこちら）か通販で探してください。M2.5 のスペーサーとねじはラズパイ用として売られているものが使えます。ケースの高さは 8.5 mm のソケットが前提で、背の低いソケットにするとケースが合いません。
+値段は [BOM.md](BOM.md) にあります。ケースの高さは 8.5 mm のソケットが前提で、背の低いソケットにするとケースが合いません。
 
 ## 3. コネクタは自分ではんだ付けする
 
