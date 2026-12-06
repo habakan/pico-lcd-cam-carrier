@@ -1,12 +1,12 @@
 # pico-lcd-cam-carrier
 
-[English README](README.md) · [BOM（英語、値段入り）](BOM.md)
+[English README](README.md) · [BOM（英語、値段入り）](BOM.md) · [発注と組み立て](ORDERING.ja.md)
 
 Raspberry Pi Pico 2 H に、Waveshare 1.3inch LCD HAT（240x240 ST7789、ジョイスティックとキー3つ）と OV7675 カメラ（Arducam B0070）をまとめて載せるキャリア基板と、そのケースの KiCad・3D プリント用データです。
 
 | ディレクトリ | 版 | 組み方 |
 |---|---|---|
-| [hat-carrier/](hat-carrier/README.md) | Rev E | HAT・Pico・カメラをソケットに差す。動作確認済み |
+| [hat-carrier/](hat-carrier/README.md) | Rev E | HAT・Pico・カメラをソケットに差す（基板にはコネクタ4つだけはんだ付け）。動作確認済み |
 | [pico2h-carrier/](pico2h-carrier/README.md) | Rev D | LCD・Pico・カメラを直接はんだ付けする下書き |
 
 ## Rev E の見た目

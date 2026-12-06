@@ -11,11 +11,11 @@ print files for the case.
 > the connectors yourself, check every pin of the HAT's header (J3): one dry joint there left the screen blank
 > while its backlight still lit.
 
-[日本語の README](README.ja.md) · [BOM with prices](BOM.md)
+[日本語の README](README.ja.md) · [BOM with prices](BOM.md) · [Ordering and assembly](ORDERING.md)
 
 | Directory | Revision | How it goes together |
 |---|---|---|
-| [hat-carrier/](hat-carrier/README.md) | Rev E | Everything plugs into sockets; no soldering. Tested |
+| [hat-carrier/](hat-carrier/README.md) | Rev E | The three boards plug into sockets; only the four connectors are soldered. Tested |
 | [pico2h-carrier/](pico2h-carrier/README.md) | Rev D | A draft where the LCD, the Pico and the camera are soldered on |
 
 ## Rev E
